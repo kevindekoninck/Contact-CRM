@@ -1,0 +1,46 @@
+<div class="details">
+  <div class="details-row">
+    <div class="label">Prénom :</div>
+    <div class="value">{{ Contact.firstName }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Nom :</div>
+    <div class="value">{{ Contact.lastName }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Email :</div>
+    <div class="value">{{ Contact.email }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Téléphone :</div>
+    <div class="value">{{ Contact.phone }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Entreprise :</div>
+    <div class="value">{{ Contact.company }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Poste :</div>
+    <div class="value">{{ Contact.jobTitle }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Catégory :</div>
+    <div class="value">{{ Contact.categoryId | contactPipe }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Favoris :</div>
+    <div class="value">{{ Contact.favorite }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Notes :</div>
+    <div class="value">{{ Contact.notes }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Crée le :</div>
+    <div class="value">{{ Contact.createAt | date: 'short' }}</div>
+  </div>
+  <div class="details-row">
+    <div class="label">Modifié le :</div>
+    <div class="value">{{ Contact.updateAt | date: 'short'}}</div>
+  </div>
+</div>

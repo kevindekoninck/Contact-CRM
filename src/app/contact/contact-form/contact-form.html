@@ -1,0 +1,38 @@
+<h2>Créer un nouveau contact</h2>
+
+<form (ngSubmit)="saveContact()">
+
+    <label>Prénom :</label>
+    <input type="text" [(ngModel)]="newContact.firstName" name="firstName" required>
+
+    <label>Nom :</label>
+    <input type="text" [(ngModel)]="newContact.lastName" name="lastName" required>
+
+    <label>Email :</label>
+    <input type="email" [(ngModel)]="newContact.email" name="email">
+
+    <label>Téléphone :</label>
+    <input type="text" [(ngModel)]="newContact.phone" name="phone">
+
+    <label>Société :</label>
+    <input type="text" [(ngModel)]="newContact.company" name="company">
+
+    <label>Poste :</label>
+    <input type="text" [(ngModel)]="newContact.jobTitle" name="jobTitle">
+
+    <label>Catégorie :</label>
+    <select [(ngModel)]="newContact.categoryId" name="categoryId">
+        <option value="A">A</option>
+        <option value="B">B</option>
+        <option value="C">C</option>
+    </select>
+
+    <label>Favori :</label>
+    <input type="checkbox" [(ngModel)]="newContact.favorite" name="favorite">
+
+    <label>Notes :</label>
+    <textarea [(ngModel)]="newContact.notes" name="notes"></textarea>
+
+    <button type="submit">Enregistrer</button>
+
+</form>

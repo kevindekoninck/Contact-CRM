@@ -1,0 +1,1 @@
+export type categoryIds = 'ET' | 'E' | 'P'

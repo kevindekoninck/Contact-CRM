@@ -17,7 +17,7 @@ export class Contact {
     id: 'uuidv4',
     firstName: 'Kévin',
     lastName: 'De Koninck',
-    email: 'prout@prout.com',
+    email: 'test@test.com',
     phone: '06 12 01 01 23',
     company: 'Pas encore',
     jobTitle: 'Pas encore',
@@ -29,3 +29,4 @@ export class Contact {
   }
 
 }
+
